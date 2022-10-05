@@ -12,7 +12,7 @@ Welcome to the vinux wiki!
 
 - [Install External dependency](https://github.com/tracyone/vinux/wiki/Install-external-dependency)
 
-- [Usa vim as manpage](https://github.com/tracyone/vinux/wiki/Usa-vim-as-manpage)
+- [Use vim as manpage](https://github.com/tracyone/vinux/wiki/Use-vim-as-manpage)
 
 - [Build YouCompleteMe](https://github.com/tracyone/vinux/wiki/Build-YouCompleteMe)
 
