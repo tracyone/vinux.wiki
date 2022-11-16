@@ -217,7 +217,7 @@ let g:fuzzysearcher_plugin_name.cur_val='fzf'
 
 ## LSP feature
 
-To enable `LSP` feature:Language Server Protocol (LSP)
+To enable `LSP`(Language Server Protocol) feature: 
 
 ```vim
 let g:feat_enable_lsp=1
